@@ -53,14 +53,14 @@ jobs:
           ./gradlew assembleDebug
 
       - name: Prepare APK artifact
-        run: cp app/build/outputs/apk/debug/app-debug.apk ntfy-relay-debug.apk
+        run: cp app/build/outputs/apk/debug/app-debug.apk relay-debug.apk
 
       - name: Publish APK to GitHub Releases
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
-          name: ntfy relay (Build #${{ github.run_number }})
+          name: Relay (Build #${{ github.run_number }})
           body: |
             Automated debug APK build from commit `${{ github.sha }}` on branch `${{ github.ref_name }}`.
-          files: ntfy-relay-debug.apk
+          files: relay-debug.apk
           make_latest: true

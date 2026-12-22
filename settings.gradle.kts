@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "ntfy relay"
+rootProject.name = "Relay"
 
 include(":app")

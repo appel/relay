@@ -1,6 +1,6 @@
 <resources>
-    <string name="app_name">ntfy relay</string>
-    <string name="top_bar_title">ntfy relay</string>
+    <string name="app_name">Relay</string>
+    <string name="top_bar_title">Relay</string>
     <string name="nav_channels">Channels</string>
     <string name="nav_settings">Settings</string>
 
@@ -58,7 +58,7 @@
     <string name="settings_notifications_permission_subtitle">Allow notifications so incoming ntfy messages alert you in the background.</string>
     <string name="settings_grant_permission">Allow</string>
     <string name="settings_battery_title">Battery optimization</string>
-    <string name="settings_battery_subtitle">Set ntfy relay to Unrestricted if your device pauses background connections.</string>
+    <string name="settings_battery_subtitle">Set Relay to Unrestricted if your device pauses background connections.</string>
     <string name="settings_open_battery_settings">Open settings</string>
     <string name="settings_share_section">Android Share Sheet</string>
     <string name="settings_share_summary">%1$d of %2$d channels active as direct share targets</string>
@@ -75,12 +75,12 @@
 
     <string name="share_sheet_title">Share to ntfy</string>
     <string name="share_choose_channel">Choose a channel</string>
-    <string name="share_no_channels">Enable at least one channel in ntfy relay to share content.</string>
+    <string name="share_no_channels">Enable at least one channel in Relay to share content.</string>
     <string name="share_title_optional">Title (optional)</string>
     <string name="share_message_label">Message</string>
     <string name="share_send_action">Send</string>
     <string name="share_sending">Sending…</string>
-    <string name="share_open_app">Open ntfy relay</string>
+    <string name="share_open_app">Open Relay</string>
 
     <string name="service_notification_channel_name">Background Connection</string>
     <string name="service_notification_channel_desc">Keeps your ntfy server connection active in the background.</string>
